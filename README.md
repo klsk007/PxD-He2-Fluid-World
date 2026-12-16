@@ -1,6 +1,28 @@
 # PxD-He2-Fluid-World
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.24987-b31b1b.svg)](https://arxiv.org/abs/2612.24987)
+
+> **Paper**: Xin Chen, *Don't Open the Box: Evolving Matter in Latent Space with Self-Consistent Electro-Atomic World Models*, [arXiv:2612.24987](https://arxiv.org/abs/2612.24987) (2026).
+
 **Thermodynamically Consistent Multiscale World Models for Liquid & Superfluid $^4\mathrm{He}$ Hydrodynamics, Wall Heat Transfer, Boiling, Kapitza Conductance, and 3D Quantum–Classical Turbulence.**
+
+---
+
+## Animated Cryogenic Simulation Gallery
+
+### 1. Three-Phase He II ↔ He I ↔ Vapor Film Boiling (`235×` Lower Temperature Error)
+![Three-Phase He II Film Boiling Animation](outputs/he2_boiling_film.gif)
+
+### 2. Microscopic Adsorbed Solidified-He Layering & Kapitza Conductance Anomaly (`209×` Jump)
+![Microscopic Kapitza Conductance Interface Animation](docs/assets/he2_kapitza_interface_autoplay.gif)
+
+### 3. 3D Two-Way Coupled Quantum–Classical Thermal Counterflow Turbulence (`T1 → T2`, `47.97×` Speedup)
+![3D Two-Way Counterflow Turbulence Animation](outputs/he2_counterflow_3d_t2.gif)
+
+### 4. 3D Cross-$\lambda$ Cooling Channel Quench & 25-Parameter Wall Heat-Flux Inversion (`78.96×` Adjoint Speedup)
+![3D Cross-Lambda Channel Quench Animation](outputs/he2_3d_channel_quench.gif)
+
+---
 
 Built on three structure-preserving pillars:
 1. **Inference-time `PxD-SCF` Variational Elliptic Projection + Zero-Unroll Sternheimer Implicit Adjoint** (enforcing $\nabla\cdot\mathbf{j} = 0$ and variable-density phase-change dilatation to machine precision on non-periodic stretched wall grids);
